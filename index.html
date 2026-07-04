@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurante Sabor da Casa</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="cabecalho">
+    <nav class="navbar">
+      <a href="#" class="logo">Sabor da Casa</a>
+
+      <ul class="menu">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#cardapio">Cardápio</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+
+      <a href="#contato" class="botao-reserva">Reservar mesa</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-conteudo">
+        <span class="etiqueta">Comida caseira com sabor especial</span>
+        <h1>Uma experiência acolhedora para todos os momentos</h1>
+        <p>
+          Pratos preparados com ingredientes frescos, atendimento próximo
+          e aquele sabor de comida feita com carinho.
+        </p>
+
+        <div class="hero-botoes">
+          <a href="#cardapio" class="botao primario">Ver cardápio</a>
+          <a href="#contato" class="botao secundario">Fazer reserva</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h2>Prato do dia</h2>
+        <p>Filé grelhado, arroz, feijão tropeiro, salada fresca e batatas rústicas.</p>
+        <strong>R$ 39,90</strong>
+      </div>
+    </section>
+
+    <section id="sobre" class="secao sobre">
+      <div>
+        <span class="subtitulo">Sobre nós</span>
+        <h2>Tradição, qualidade e atendimento familiar</h2>
+        <p>
+          O Restaurante Sabor da Casa nasceu com a proposta de oferecer refeições
+          saborosas em um ambiente simples, confortável e acolhedor.
+        </p>
+        <p>
+          Nosso foco é servir bem, valorizar ingredientes frescos e criar uma
+          experiência agradável para famílias, amigos e trabalhadores da região.
+        </p>
+      </div>
+
+      <div class="sobre-dados">
+        <div>
+          <strong>8+</strong>
+          <span>Anos de história</span>
+        </div>
+        <div>
+          <strong>25+</strong>
+          <span>Opções no cardápio</span>
+        </div>
+        <div>
+          <strong>4.8</strong>
+          <span>Avaliação média</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="cardapio" class="secao">
+      <span class="subtitulo">Cardápio</span>
+      <h2>Pratos mais pedidos</h2>
+
+      <div class="grid-cardapio">
+        <article class="card-prato">
+          <div class="imagem-prato">🍝</div>
+          <h3>Macarrão Artesanal</h3>
+          <p>Massa fresca com molho especial da casa.</p>
+          <strong>R$ 32,90</strong>
+        </article>
+
+        <article class="card-prato">
+          <div class="imagem-prato">🥩</div>
+          <h3>Filé Grelhado</h3>
+          <p>Acompanha arroz, feijão tropeiro e salada.</p>
+          <strong>R$ 39,90</strong>
+        </article>
+
+        <article class="card-prato">
+          <div class="imagem-prato">🍔</div>
+          <h3>Hambúrguer da Casa</h3>
+          <p>Pão artesanal, carne suculenta e molho especial.</p>
+          <strong>R$ 29,90</strong>
+        </article>
+
+        <article class="card-prato">
+          <div class="imagem-prato">🥗</div>
+          <h3>Salada Completa</h3>
+          <p>Folhas frescas, legumes, frango grelhado e molho leve.</p>
+          <strong>R$ 27,90</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao destaque">
+      <h2>Atendimento no salão, retirada e delivery</h2>
+      <p>
+        Faça seu pedido pelo WhatsApp ou venha nos visitar. Estamos prontos para
+        receber você com conforto e qualidade.
+      </p>
+      <a href="#contato" class="botao primario">Entrar em contato</a>
+    </section>
+
+    <section id="depoimentos" class="secao">
+      <span class="subtitulo">Depoimentos</span>
+      <h2>O que os clientes dizem</h2>
+
+      <div class="grid-depoimentos">
+        <article class="depoimento">
+          <p>"Comida maravilhosa, atendimento excelente e preço justo."</p>
+          <strong>Mariana Souza</strong>
+        </article>
+
+        <article class="depoimento">
+          <p>"Ambiente muito agradável. Já virou meu restaurante favorito."</p>
+          <strong>Lucas Almeida</strong>
+        </article>
+
+        <article class="depoimento">
+          <p>"Ótima opção para almoço em família. Recomendo muito."</p>
+          <strong>Fernanda Lima</strong>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato" class="secao contato">
+      <div>
+        <span class="subtitulo">Contato</span>
+        <h2>Reserve sua mesa ou faça seu pedido</h2>
+        <p>Rua das Flores, 123 - Centro</p>
+        <p>Segunda a sábado, das 11h às 22h</p>
+        <p>WhatsApp: (21) 99999-9999</p>
+      </div>
+
+      <form class="formulario">
+        <input type="text" placeholder="Seu nome" required />
+        <input type="tel" placeholder="Seu telefone" required />
+        <textarea placeholder="Mensagem" rows="5"></textarea>
+        <button type="submit">Enviar mensagem</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>© 2026 Restaurante Sabor da Casa. Todos os direitos reservados.</p>
+    <p>Projeto desenvolvido para portfólio.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
