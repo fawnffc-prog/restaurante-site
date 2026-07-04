@@ -67,10 +67,11 @@ Este projeto foi desenvolvido com o objetivo de praticar desenvolvimento web, or
 ## 📧 Contato
 
 GitHub:
-https://github.com/SEU-USUARIO
+https://github.com/fawnffc
 
-LinkedIn:
-https://linkedin.com/in/SEU-USUARIO
+email:
+fawnffc@gmail.com
+
 
 ---
 
